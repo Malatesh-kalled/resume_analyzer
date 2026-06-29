@@ -22,7 +22,7 @@ Built with Python, Streamlit, and Google Gemini API.
 
 ## Demo
 
-> Live app: [your-app-name.streamlit.app](https://resumeanalyzer-dcvx28zmukuibr5pjjgncv.streamlit.app/)
+> Live app: [Resume analyzer](https://resumeanalyzer-dcvx28zmukuibr5pjjgncv.streamlit.app/)
 
 ---
 
