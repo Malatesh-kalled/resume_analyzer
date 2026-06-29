@@ -4,7 +4,7 @@ An AI-powered resume analyzer that compares your resume against a job descriptio
 
 Built with Python, Streamlit, and Google Gemini API.
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red) ![Gemini](https://img.shields.io/badge/Google-Gemini_API-orange)
+
 
 ---
 
@@ -22,7 +22,7 @@ Built with Python, Streamlit, and Google Gemini API.
 
 ## Demo
 
-> Live app: [your-app-name.streamlit.app](https://your-app-name.streamlit.app)
+> Live app: [your-app-name.streamlit.app](https://resumeanalyzer-dcvx28zmukuibr5pjjgncv.streamlit.app/)
 
 ---
 
